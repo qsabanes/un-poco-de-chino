@@ -31,6 +31,19 @@ export const bookSupport={
 bookSupport[5]={pages:'30–31 y 36',focus:'Cortesía y aclarar nombres y apellidos',links:[['Diálogo y disculpas (pista 02-9)','30'],['Comprensión y respuestas','31'],['Vocabulario','36']],notes:[['Disculpas y respuestas','Relaciona 不好意思 y 对不起 con 没关系; relaciona 谢谢 con 不客气. En S5 estas expresiones ya pertenecen al vocabulario de clase.'],['Apellido y nombre','姓 introduce el apellido y 叫 presenta cómo se llama alguien. El diálogo del libro permite observar cómo corregir una confusión con 但是.'],['Escucha con el libro','Abre la página impresa 30 y escucha la pista 02-9 de tus audios importados. Después vuelve a las preguntas de comprensión de la p. 31.']],checks:[['Completa: 谢谢！ → …','不客气。 Bú kèqi. De nada.'],['Completa: 对不起。 → …','没关系。 Méi guānxi. No pasa nada.'],['¿Qué expresa 但是?','Un contraste: pero. Por ejemplo, 她是学生，但是我不是。 Ella es estudiante, pero yo no.']]};
 bookSupport[6]={pages:'49–50, 54, 60–63',focus:'Números, teléfonos, edad y contexto cultural',links:[['Cifras y teléfonos','49–50'],['Expresar la edad','54'],['Escritura de números','60–62'],['Asociaciones culturales','63']],notes:[['Una cantidad o un código','Como cantidad, 14 es 十四. Al dictar un código, 1 y 4 se leen por separado. En teléfonos, el 1 suele pronunciarse yāo.'],['La edad sin tener','Sujeto + número + 岁 expresa la edad. No se usa 有, aunque el español emplee tener.'],['Cultura como contexto','Las asociaciones de algunos números se apoyan en parecidos de sonido. No describen las creencias ni los gustos de todas las personas chinas.']],checks:[['¿Qué cambia entre 十四 y 四十?','十四 shí sì es 14; 四十 sì shí es 40.'],['¿Se lee un teléfono como una cantidad?','No. Se dicta cifra por cifra, con líng para el cero y habitualmente yāo para el uno.'],['¿Cómo dices que tienes 25 años?','我二十五岁。 Wǒ èr shí wǔ suì. Sin 有 ni 是.']]};
 bookSupport[7]={pages:'40–42 y 52–55',focus:'Familia, tener y preguntar edades',links:[['Familia, 有 y 没有','40–42'],['Clasificador 口 y tamaño de la familia','52–54'],['Preguntar y expresar edad, 今年 y 了','54–55']],notes:[['Edad y posesión son dos estructuras','我有姐姐 significa tener hermana mayor. 我二十五岁 expresa edad y no lleva 有.'],['La negación de 有','Se usa 没有. Las respuestas breves a preguntas con 有…吗 son 有 o 没有.'],['口 frente a otros clasificadores','La clase trabaja número + 口 + 人 para contar miembros de una familia. El libro añade 个 y 两 para expresar otras cantidades; aquí quedan como ampliación opcional.'],['Preguntas de edad','多大 es general; 几岁 es habitual con niños pequeños. El 了 final se refiere aquí a la situación actual o a un cambio, sin ser una marca automática de pasado.']],checks:[['¿Qué respondes a 你有弟弟吗？ si no tienes?','没有。 Méiyǒu. No tengo.'],['¿Cómo preguntas cuántos sois en su familia?','你家有几口人？ Nǐ jiā yǒu jǐ kǒu rén?'],['¿Es correcto 我有二十五岁?','Para la edad, di 我二十五岁。 No uses 有.']]};
+bookSupport[8]={
+ pages:'52–53',
+ focus:'Clasificadores y cantidades',
+ links:[['Contar personas y miembros de una familia con 个 y 口','52'],['两 delante de 个 y 口','53']],
+ notes:[
+  ['Dos formas de contar personas','Compara 四个人, cuatro personas, y 四口人, cuatro miembros de una familia. El clasificador indica qué estás contando.'],
+  ['Dos delante del clasificador','Practica 两个人 y 两口人. Para preguntar por la cantidad cambia 两 por 几: 几个人 o 几口人.'],
+ ],
+ checks:[
+  ['¿Cómo dices «dos miembros de una familia»?','两口人。 Liǎng kǒu rén.'],
+  ['¿Cómo preguntas «¿cuántas personas?»?','几个人？ Jǐ ge rén?'],
+ ],
+};
 const words={
  6:[['shuzi','数字','shùzì','número / cifra',49],['wenhua','文化','wénhuà','cultura',63],['fa-culture','发','fā','prosperar (asociación cultural con 八)',63],['si-culture','死','sǐ','morir (parecido de sonido con 四)',63]],
  7:[['ge-classifier','个','ge','clasificador general (neutro en estas frases)',52],['liang','两','liǎng','dos, delante de clasificadores',53],['nver','女儿',"nǚ'ér",'hija',40],['erzi','儿子','érzi','hijo',55]],
