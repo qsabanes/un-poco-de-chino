@@ -6,7 +6,7 @@ Una web para repasar chino al ritmo de la clase, en PC y móvil.
 
 ## Para practicar
 
-- Sesiones 1–8: sonidos, presentaciones, países, números, edad, familia y amigos.
+- Sesiones 1–9: sonidos, presentaciones, países, números, edad, familia, amigos, posesión y mascotas.
 - Reconocimiento de caracteres desde pinyin y construcción de frases sin teclado chino.
 - Tarjetas con repetición espaciada, vocabulario de clase y mazos opcionales HSK 1–3 de 2026.
 - Tabla de 403 sílabas y 1.612 audios, comparación de tonos y ejercicios de escucha.

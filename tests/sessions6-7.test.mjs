@@ -6,7 +6,7 @@ import {chineseNumber,numberPinyin,session6Questions} from '../session6.js';
 import {session7Questions} from '../session7.js';
 import {session7ReviewHTML} from '../session7-review.js';
 import {bookSupport,bookVocabulary} from '../book-support.js';
-assert.deepEqual(classes.map(c=>c.id),[1,2,3,4,5,6,7,8]);
+assert.deepEqual(classes.map(c=>c.id),[1,2,3,4,5,6,7,8,9]);
 assert.deepEqual([1,2,3,4,5].map(n=>cardsForScope('s'+n).length),[15,41,31,42,27]);
 assert.equal(cardsForScope('s6').length,37);assert.equal(cardsForScope('s7').length,48);
 assert.equal(new Set(vocabulary.map(v=>v.id)).size,vocabulary.length);
